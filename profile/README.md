@@ -1,46 +1,48 @@
 <div align="center">
   <a href="https://trivolut.com">
-    <img src="https://cdn.trivolut.com/assets/logo/logo-white.png" alt="Trivolut Logo" width="400" />
+    <img src="https://cdn.trivolut.com/assets/logo/logo-white.png" alt="Trivolut" width="360" />
   </a>
-  <br>
+  <p><strong>A Dutch hosting company for game servers, VPS, Discord bots and websites.</strong></p>
   <p>
-    <a href="https://trivolut.com">Website</a> • 
-    <a href="https://my.trivolut.com">Client Portal</a> • 
-    <a href="https://support.trivolut.com">Support</a>
+    <a href="https://trivolut.com">Website</a> ·
+    <a href="https://trivolut.com/shop">Shop</a> ·
+    <a href="https://my.trivolut.com">Customer panel</a> ·
+    <a href="https://trivolut.com/knowledgebase">Knowledge base</a> ·
+    <a href="https://status.trivolut.com">Status</a> ·
+    <a href="https://trivolut.com/discord">Discord</a>
   </p>
 </div>
 
 ---
 
-Welcome to the official GitHub organization of **Trivolut**! 
+Trivolut is a hosting company that builds its own platform: the shop, the customer panel, the game panel, the bot
+platform and the support desk are written in house, so every part of a customer's service lives in one place.
 
-Trivolut is a modern hosting provider offering Virtual Private Servers (VPS), game servers, web hosting, and domains. We provide an intuitive, user-friendly client portal that makes managing your services simple and efficient.
+## What we host
 
-Built with a strong focus on speed, reliability, and transparency, our goal is to offer high-quality hosting without unnecessary complexity.
-
-## 🎯 What We Stand For
-
-- **Straightforward Hosting:** No convoluted dashboards or hidden fees, just a clear and seamless experience for managing your servers and hosting packages.
-- **Flexible & Scalable:** Whether you need a simple web hosting plan, a reliable game server to play with friends, or a powerful VPS for your development projects, we've got you covered.
-- **Transparent Pricing:** Simple billing with direct, real-time insights into your active services and expenses. Take control of your budget effortlessly.
-- **Fast Support:** Our ticket system ensures you get prompt and helpful assistance whenever you need it.
-
-## 🔒 Our Codebase
-
-To ensure the security, stability, and privacy of our platform, the core infrastructure of Trivolut is kept **private**. This includes:
-- Our client portal (`my.trivolut.com`)
-- Our REST API (`api.trivolut.com`)
-- Our internal control panels
-- Our main public website
-
-While our core services are closed-source, this GitHub organization serves as a space for our community. In the future, we plan to use this space to share open-source tools, API libraries, and other community-driven projects.
-
-## 🌐 Links & Contact
-
-| Resource | Link |
+| | |
 | :--- | :--- |
-| **Website** | [trivolut.com](https://trivolut.com) |
-| **Client Portal** | [my.trivolut.com](https://my.trivolut.com) |
-| **Support Center** | [support.trivolut.com](https://support.trivolut.com) |
+| **Game servers** | Minecraft (Java and Bedrock), Rust, ARK, Palworld and more, with a game panel, file manager, SFTP, schedules and backups. |
+| **VPS** | KVM servers on AMD Ryzen hardware, with a console in the browser and a choice of operating systems. |
+| **Discord bots** | Host your own bot on [bot.trivolut.com](https://bot.trivolut.com): upload the code, start it, read the logs. |
+| **Web hosting** | DirectAdmin packages with mail, databases and free SSL. |
 
----
+## How we work
+
+- **One account for everything.** One sign-in, one wallet and one invoice history for all services.
+- **Clear prices.** Shop prices include VAT.
+- **Help in your language.** The site, the panel and support are available in English, Dutch, German and French.
+- **Open about incidents.** Outages and maintenance are posted on the [status page](https://status.trivolut.com).
+
+## Code
+
+The platform itself is private: it holds the payment, account and server management of our customers. This
+organization is where we will publish what others can use, such as API clients and small open source tools.
+
+## Contact
+
+- Questions about a service: [trivolut.com/contact](https://trivolut.com/contact) or a ticket in the
+  [customer panel](https://my.trivolut.com).
+- Security issues: please report them privately through [trivolut.com/contact](https://trivolut.com/contact), not in a
+  public issue.
+- Community and announcements: [Discord](https://trivolut.com/discord).
